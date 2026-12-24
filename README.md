@@ -105,3 +105,6 @@ Open source – feel free to build, modify, and share.
 Built to help remember daily heart medication.  
 Thanks to everyone who shares open-source hardware and code.
 Grok           https://grok.com/share/bGVnYWN5LWNvcHk_21277de5-8d27-4656-ae9a-4a7508b8eaca
+
+<img width="596" height="542" alt="image" src="https://github.com/user-attachments/assets/542ddfe0-c5ae-47eb-bda7-6b8e437aa5bf" />
+12mm PBS-11A PBS-11B Push Button Switch example: shop around https://www.ebay.com/itm/168453698516
