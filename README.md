@@ -89,7 +89,7 @@ After the last field (or when you press Ack), everything is saved and the clock 
 - Designed as a pill capsule
 - Two halves joined with M3 self-tapping screws + alignment lip
 - Nano mounted with M2 screws
-- Files: `Case_Front.stl`, `Case_Back.stl` (or your Fusion 360 file)
+- Files: `Case_Front.stl`, `Case_Back.stl` 
 
 ## First-Time Setup
 1. Upload the sketch.
@@ -103,3 +103,4 @@ Open source – feel free to build, modify, and share.
 ## Credits
 Built to help remember daily heart medication.  
 Thanks to everyone who shares open-source hardware and code.
+Grok           https://grok.com/share/bGVnYWN5LWNvcHk_21277de5-8d27-4656-ae9a-4a7508b8eaca
