@@ -6,7 +6,8 @@ Morning and Evening medicine reminder Alarm
 A simple, reliable Arduino-based medication reminder built inside a 3D-printed pill-capsule case.  
 Designed to help remember morning and evening medicine with a clear OLED display, loud buzzer, and easy button controls.
 
-<img width="1520" height="842" alt="Pill_Capsule_Reminder_Alarm_Clock" src="https://github.com/user-attachments/assets/0b90c0f4-fa4c-4e83-9577-ae5d4d844924" />
+<img width="921" height="517" alt="image" src="https://github.com/user-attachments/assets/5be42f7c-880b-4290-b970-093d152f88b4" />
+
 
 
 <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/06ff7479-683d-48f6-ae11-924e35142503" />
